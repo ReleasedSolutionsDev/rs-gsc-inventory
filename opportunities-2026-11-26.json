@@ -1,0 +1,137 @@
+{
+  "site": "sc-domain:releasedsolutions.net",
+  "generated_utc": "2026-11-26T19:35:38+00:00",
+  "period_days": 90,
+  "windows": {
+    "recent": "2026-11-10 to 2026-11-23",
+    "prior": "2026-10-27 to 2026-11-09"
+  },
+  "thresholds": {
+    "near_page_1": {
+      "position_range": [
+        8,
+        20
+      ],
+      "min_impressions": 30
+    },
+    "low_ctr": {
+      "max_position": 10,
+      "min_impressions": 50,
+      "max_ctr": 0.02
+    },
+    "losing_pages": {
+      "min_prior_clicks": 10,
+      "decline_pct_threshold": 30
+    }
+  },
+  "near_page_1": [
+    {
+      "query": "release solutions",
+      "impressions": 195,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 16.0
+    },
+    {
+      "query": "website maintenance and optimization",
+      "impressions": 143,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.7
+    },
+    {
+      "query": "complete web presence management",
+      "impressions": 69,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.6
+    },
+    {
+      "query": "website updates and optimization",
+      "impressions": 62,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.4
+    },
+    {
+      "query": "online presence management company",
+      "impressions": 61,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.9
+    },
+    {
+      "query": "the power of a well-crafted sitemap why your small business needs one",
+      "impressions": 50,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "query": "online local presence management",
+      "impressions": 44,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.6
+    },
+    {
+      "query": "small business digital marketing audit",
+      "impressions": 36,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.3
+    },
+    {
+      "query": "brand url",
+      "impressions": 35,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 16.7
+    }
+  ],
+  "low_ctr": [
+    {
+      "query": "ai visibility assessment businessabc",
+      "impressions": 1440,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "query": "ai visibility assessment by businessabc",
+      "impressions": 1284,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.6
+    },
+    {
+      "query": "website support and optimization",
+      "impressions": 91,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.5
+    },
+    {
+      "query": "how to use branded links for influencer campaigns",
+      "impressions": 72,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "query": "social media marketing",
+      "impressions": 51,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.2
+    },
+    {
+      "query": "the power of a well-crafted sitemap why your small business needs one",
+      "impressions": 50,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5
+    }
+  ],
+  "losing_pages": []
+}
