@@ -675,5 +675,15 @@
       "Not Discovered": 2,
       "Excluded by \u2018noindex\u2019 tag": 1
     }
+  },
+  {
+    "date": "2026-12-03",
+    "counts": {
+      "Indexed": 139,
+      "Crawled": 21,
+      "Discovered": 7,
+      "Not Discovered": 7,
+      "Excluded by \u2018noindex\u2019 tag": 1
+    }
   }
 ]
