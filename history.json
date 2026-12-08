@@ -721,8 +721,8 @@
     "counts": {
       "Indexed": 139,
       "Crawled": 21,
-      "Not Discovered": 6,
-      "Discovered": 8,
+      "Discovered": 12,
+      "Not Discovered": 2,
       "Excluded by \u2018noindex\u2019 tag": 1
     }
   }
