@@ -1,0 +1,165 @@
+{
+  "site": "sc-domain:releasedsolutions.net",
+  "generated_utc": "2026-12-12T03:19:08+00:00",
+  "period_days": 90,
+  "windows": {
+    "recent": "2026-11-26 to 2026-12-09",
+    "prior": "2026-11-12 to 2026-11-25"
+  },
+  "thresholds": {
+    "near_page_1": {
+      "position_range": [
+        8,
+        20
+      ],
+      "min_impressions": 30
+    },
+    "low_ctr": {
+      "max_position": 10,
+      "min_impressions": 50,
+      "max_ctr": 0.02
+    },
+    "losing_pages": {
+      "min_prior_clicks": 10,
+      "decline_pct_threshold": 30
+    }
+  },
+  "near_page_1": [
+    {
+      "query": "website maintenance and optimization",
+      "impressions": 117,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.4
+    },
+    {
+      "query": "online presence management company",
+      "impressions": 83,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 14.9
+    },
+    {
+      "query": "complete web presence management",
+      "impressions": 69,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.6
+    },
+    {
+      "query": "context history unavailable chatgpt",
+      "impressions": 62,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "query": "the power of a well-crafted sitemap why your small business needs one",
+      "impressions": 55,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.9
+    },
+    {
+      "query": "miami website maintenance",
+      "impressions": 53,
+      "clicks": 26,
+      "ctr": 0.49056603773584906,
+      "position": 8.1
+    },
+    {
+      "query": "local presence management",
+      "impressions": 48,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.5
+    },
+    {
+      "query": "brand url",
+      "impressions": 46,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19.6
+    },
+    {
+      "query": "small business digital marketing audit",
+      "impressions": 43,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.2
+    },
+    {
+      "query": "website updates and optimization",
+      "impressions": 40,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.6
+    },
+    {
+      "query": "website maintenance miami",
+      "impressions": 35,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.2
+    },
+    {
+      "query": "fix 404 errors for ai crawlers",
+      "impressions": 32,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 14.3
+    },
+    {
+      "query": "branded link management",
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 17.3
+    }
+  ],
+  "low_ctr": [
+    {
+      "query": "ai visibility assessment businessabc",
+      "impressions": 3281,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "query": "ai visibility assessment by businessabc",
+      "impressions": 3249,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "query": "website support and optimization",
+      "impressions": 76,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.6
+    },
+    {
+      "query": "how to use branded links for influencer campaigns",
+      "impressions": 74,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "query": "context history unavailable chatgpt",
+      "impressions": 62,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "query": "the power of a well-crafted sitemap why your small business needs one",
+      "impressions": 55,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.9
+    }
+  ],
+  "losing_pages": []
+}
