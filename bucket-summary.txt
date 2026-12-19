@@ -1,1 +1,1 @@
-150 Indexed · 5 Not Discovered · 6 Discovered · 20 Crawled · 1 Redirect · 1 Excluded by ‘noindex’ tag
+156 Indexed · 5 Discovered · 20 Crawled · 1 Redirect · 1 Excluded by ‘noindex’ tag
