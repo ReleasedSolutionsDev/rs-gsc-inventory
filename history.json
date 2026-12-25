@@ -877,5 +877,15 @@
       "Redirect": 1,
       "Excluded by \u2018noindex\u2019 tag": 1
     }
+  },
+  {
+    "date": "2026-12-25",
+    "counts": {
+      "Indexed": 167,
+      "Crawled": 19,
+      "Discovered": 2,
+      "Redirect": 1,
+      "Excluded by \u2018noindex\u2019 tag": 1
+    }
   }
 ]
